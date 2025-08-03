@@ -1,0 +1,235 @@
+.home{
+    display: flex;
+    flex-direction: column;
+    margin: 1rem 0;
+    text-align: center;
+}
+
+.discover{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.discover .photos{
+display: flex;
+flex-direction: column;
+}
+.discover .photos .up, .discover .photos .down{
+  display: flex;
+}
+
+
+
+.promo {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.promo h1{
+    font-size: 2.5rem;
+    font-family: "Playfair", serif;
+    letter-spacing: .4rem;
+}
+.promo ul{
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.promo ul li{
+    list-style: none;
+    cursor: pointer;
+}
+.promo ul li:hover{
+    text-decoration: underline;
+}
+.vertical{
+    width: 1.5rem;
+    height: 30rem;
+    background-image: linear-gradient(-35deg, #cadeb5,#adead0d8, #f6bbd2, #ffd2dc);
+    border-radius: .4rem;
+    margin: 2rem 0;
+}
+
+/* Responsive newArrivals section */
+.newArrivals {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 2rem 1rem;
+  gap: 1.5rem;
+  background-color: #ffd2dc;
+  align-items: center;
+}
+
+.newArrivals h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.newArrivals .new {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+
+
+@media screen and (max-width: 500px) {
+  .newArrivals {
+    padding: 1rem 0.5rem;
+  }
+
+  .newArrivals h2 {
+    font-size: 1.5rem;
+  }
+
+  .newArrivals .new {
+    gap: 1rem;
+  }
+  
+}
+
+
+.arrival{
+    background-color: #adead08a;
+}
+.new{
+    display: flex;
+}
+
+.Email{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    position: relative;
+    margin: 1rem;
+}
+
+.Email input{
+    width: 30dvw;
+    padding: .5rem;
+    border-radius: 1rem;
+   
+    
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.input-div{
+    position: relative;
+    width: fit-content;
+}
+.env{
+    position: absolute;
+    right: .7rem;
+    bottom: .7rem;
+}
+.Email input::placeholder{
+    font-size: 1.1rem;
+}
+
+.newsletter{
+    background-color: #33806836;
+}
+
+.newsletter h2{
+  margin: 1rem;
+}
+
+.reviews{
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.testimonials h2{
+     margin: 4rem 0 0 0;
+}
+.review{
+    display: flex;
+    flex-direction: column;
+    width: 20rem;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 1rem;
+    background-color: #cadeb5a5;
+    border-radius: 1rem;
+    box-shadow: .2rem .2rem .6rem black;
+    margin: 1rem;
+    
+}
+.review p{
+  text-align: left;
+}
+
+.horizontal{
+    width: 25%;
+    height: 1rem;
+    background-image: linear-gradient(-35deg, #cadeb5,#adead0d8, #f6bbd2, #ffd2dc);
+    border-radius: 1rem;
+    border: none;
+    margin: 5rem auto;
+    text-align: left;
+}
+
+@media screen and (max-width:800px) {
+    .container{
+        flex-direction: column;
+        gap: 2rem;
+    }
+    .newArrivals{
+        flex-direction: column;
+    }
+    .testimonials .reviews{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .photos .down{
+        margin: 0;
+        padding: 0;
+    }
+
+    .newArrivals .new {
+    gap: 1.5rem;
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .newArrivals h2 {
+    font-size: 1.8rem;
+  }
+  .vertical{
+    height: 50dvh;
+  }
+  .horizontal{
+    width: 70dvw;
+  }
+}
+
+@media screen and (max-width:700px){
+    
+    .promo h1{
+        font-size: 1.8rem;
+    }
+  .promo ul{
+    justify-content: center;
+    align-items: center;
+    
+  }
+  .promo ul li{
+    margin: 0 .4rem ;
+    font-size: .8rem;
+  }
+}

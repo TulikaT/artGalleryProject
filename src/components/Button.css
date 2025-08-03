@@ -1,0 +1,14 @@
+.btn button{
+    width: 10rem;
+    padding: .7rem;
+    background-color: greenyellow;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    box-shadow: .2rem .2rem .3rem black;
+    margin: .5rem 0;
+
+}
+.btn button:hover{
+    transform: scale(1.1);
+}

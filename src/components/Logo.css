@@ -1,0 +1,7 @@
+#logo{
+ font-size: 1.3rem;
+ font-family: serif;
+ cursor: pointer;
+ border: 6px double black;
+ padding: .5rem;
+}

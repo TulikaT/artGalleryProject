@@ -1,0 +1,72 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: linear-gradient(to right, #cadeb5,#adead0d8, #f6bbd2, #ffd2dc);
+    color: black;
+    padding:  1rem;
+    z-index: 1;
+    position: sticky;
+    top: 0;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    text-decoration: none;
+}
+
+nav ul a{
+    color: black;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+nav ul a:hover{
+    text-decoration: underline ;
+}
+
+nav ul li {
+    margin: 0 1rem;
+    
+}
+
+nav .hamburger{
+    display: none;
+}
+
+nav .hamburger .icon{ 
+    width: 25px;
+    height: 3px;
+    background-color: rgb(0, 0, 0);
+    margin:  2px 0;
+}
+
+@media screen and (max-width:800px) {
+    
+   nav .hamburger{
+    display: flex;
+    flex-direction: column;
+    position:relative;
+   } 
+   nav ul{
+    display: none;
+   }
+   nav .toggle{
+    width: auto;
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    top: 70%;
+    right: 0;
+    background-image: linear-gradient(to right, #cadeb5, #f6bbd2, #ffd2dc);
+    padding: 1rem;
+    align-items: flex-start;
+}
+nav .toggle li{
+    padding: 3px 0;
+}
+
+}

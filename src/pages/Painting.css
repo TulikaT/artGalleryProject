@@ -1,0 +1,19 @@
+.paintings{
+    display: flex;
+    flex-direction: column;
+    margin: 1rem 0;
+}
+.paintings section{
+    display: flex;
+    flex-direction: column;
+}
+.paintings section h2{
+    text-align: left;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+.paintings section .paint{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}

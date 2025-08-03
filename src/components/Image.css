@@ -1,0 +1,61 @@
+.img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.img img {
+  width: 12dvw;
+  height: 28dvh;
+  margin: 0.5rem;
+  border-radius: 1rem;
+  box-shadow: 0.3rem 0.3rem 0.6rem rgba(0, 0, 0, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  object-fit: cover;
+}
+
+.img img:hover {
+  transform: scale(1.08) rotateZ(1deg);
+  box-shadow: 0.6rem 0.6rem 1.2rem rgba(0, 0, 0, 0.5);
+}
+
+/* Max-width: 1500px */
+@media screen and (max-width: 1500px) {
+  .img img {
+    width: 10dvw;
+    height: 24dvh;
+  }
+}
+
+/* Max-width: 1000px */
+@media screen and (max-width: 1000px) {
+  .img img {
+    width: 12dvw;
+    height: 20dvh;
+  }
+}
+
+/* Max-width: 800px */
+@media screen and (max-width: 800px) {
+  .img img {
+    width: 18dvw;
+    height: 18dvh;
+  }
+}
+
+/* Max-width: 600px */
+@media screen and (max-width: 600px) {
+  .img img {
+    width: 25dvw;
+    height: 16dvh;
+  }
+}
+
+/* Max-width: 400px */
+@media screen and (max-width: 400px) {
+  .img img {
+    width: 35dvw;
+    height: 15dvh;
+  }
+}
