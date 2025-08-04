@@ -232,4 +232,16 @@ flex-direction: column;
     margin: 0 .4rem ;
     font-size: .8rem;
   }
+  .Email{
+    flex-direction: column;
+  }
+  .Email .input-div{
+    width: 100%;
+  }
+  .Email .env{
+    display: none;
+  }
+  .Email button{
+    margin: 0;
+  }
 }

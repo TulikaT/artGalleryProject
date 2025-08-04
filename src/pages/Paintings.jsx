@@ -50,7 +50,7 @@ function Paintings() {
   ];
 
   return (
-    <section className="paintings">
+    <section className='paintings'>
       <section className="painting">
         <h2>Paintings</h2>
         <div className="paint">

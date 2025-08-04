@@ -3,7 +3,7 @@ import "./About.css";
 
 const About = () => {
   return (
-    <section className="about-section">
+    <section className='about-section'>
       <div className="about-container">
         <div className="about-text">
           <h1>About Our Gallery</h1>

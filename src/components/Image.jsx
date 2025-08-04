@@ -4,7 +4,7 @@ import './Image.css'
 function Image({img}) {
   return (
     <div className='img'>
-        <img src={img} alt="" />
+        <img src={img} alt="art" className="fade-in" />
     </div>
   )
 }

@@ -2,12 +2,11 @@ nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-image: linear-gradient(to right, #cadeb5,#adead0d8, #f6bbd2, #ffd2dc);
-    color: black;
     padding:  1rem;
     z-index: 1;
     position: sticky;
     top: 0;
+    background-image: linear-gradient(to right, #cadeb5,#adead0d8, #f6bbd2, #ffd2dc);
 }
 
 nav ul{
@@ -44,29 +43,33 @@ nav .hamburger .icon{
     margin:  2px 0;
 }
 
-@media screen and (max-width:800px) {
-    
-   nav .hamburger{
+
+
+@media screen and (max-width: 800px) {
+  nav .hamburger {
     display: flex;
     flex-direction: column;
-    position:relative;
-   } 
-   nav ul{
+    cursor: pointer;
+  }
+
+  nav ul {
     display: none;
-   }
-   nav .toggle{
+  }
+
+  nav ul.toggle {
+    display: flex !important;
     width: auto;
-    display: flex;
-    position: absolute;
     flex-direction: column;
+    position: absolute;
     top: 70%;
     right: 0;
     background-image: linear-gradient(to right, #cadeb5, #f6bbd2, #ffd2dc);
     padding: 1rem;
     align-items: flex-start;
-}
-nav .toggle li{
-    padding: 3px 0;
-}
+    z-index: 999;
+  }
 
+  nav ul.toggle li {
+    padding: 3px 0;
+  }
 }

@@ -1,7 +1,8 @@
-import React from 'react';
+import React, { useState } from 'react';
 import HomePage from './pages/HomePage';
 import Navbar from './components/Navbar';
 import './App.css';
+
 import Paintings from './pages/Paintings';
 import Contact from './pages/Contact';
 import About from './pages/About';
@@ -11,16 +12,16 @@ import Footer from './components/Footer';
 function App() {
   return (
     <div className="page-container">
-    <Navbar/>
-    <Routes>
+    <Navbar />
+    <Routes className='routes'>
 
-    <Route path='/' element={<HomePage/>}/>
-    <Route path='/paintings' element={<Paintings/>}/>
-    <Route path='/about' element={<About/>}/>
-    <Route path='/contact' element={<Contact/>}/>
+    <Route path='/' element={<HomePage/>} />
+    <Route path='/paintings' element={<Paintings/>} />
+    <Route path='/about' element={<About/>} />
+    <Route path='/contact' element={<Contact/>} />
     
     </Routes>
-    <Footer/>
+    <Footer />
     </div> 
   )
 }

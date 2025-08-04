@@ -11,7 +11,7 @@ library.add(fas, far, fab)
 
 function Footer() {
   return (
-    <footer>
+    <footer >
         <div className='footer-info'>
             <div className='info'>
                 <h3>About Us</h3>
