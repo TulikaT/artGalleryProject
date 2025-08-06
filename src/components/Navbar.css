@@ -17,6 +17,10 @@ nav ul{
     text-decoration: none;
 }
 
+.none.toggle{
+  display: none;
+}
+
 nav ul a{
     color: black;
     text-decoration: none;
