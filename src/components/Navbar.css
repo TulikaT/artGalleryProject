@@ -28,6 +28,7 @@ nav ul a{
 }
 
 nav ul a:hover{
+    color: #303030;
     text-decoration: underline ;
 }
 
@@ -67,13 +68,19 @@ nav .hamburger .icon{
     position: absolute;
     top: 70%;
     right: 0;
-    background-image: linear-gradient(to right, #cadeb5, #f6bbd2, #ffd2dc);
+    background-color: rgba(255, 255, 255, 0.534);
+    box-shadow: .2rem .2rem .4rem black;
+    margin-right: .5rem;
+    border-radius: 1rem;
     padding: 1rem;
     align-items: flex-start;
     z-index: 999;
   }
-
+  
   nav ul.toggle li {
     padding: 3px 0;
+  }
+  nav ul.toggle li:hover{
+    text-decoration: underline;
   }
 }
